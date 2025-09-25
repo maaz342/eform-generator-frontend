@@ -3,7 +3,6 @@ export default function Footer() {
     <footer className="bg-dark text-light pt-5 pb-4 mt-auto">
       <div className="container">
         <div className="row text-center text-md-start">
-          {/* Brand / About Section */}
           <div className="col-md-4 mb-4">
             <h5 className="fw-bold text-warning">E-Form Generator</h5>
             <p>
@@ -12,7 +11,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Services / Features Section */}
           <div className="col-md-4 mb-4">
             <h5 className="fw-bold">Our Features</h5>
             <p className="mb-2">✔ Secure Authentication</p>
@@ -21,7 +19,6 @@ export default function Footer() {
             <p className="mb-0">✔ Cloud Ready & Scalable</p>
           </div>
 
-          {/* Contact Info */}
           <div className="col-md-4 mb-4">
             <h5 className="fw-bold">Contact Us</h5>
             <p className="mb-1">📧 support@eform.com</p>

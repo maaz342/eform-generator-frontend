@@ -12,7 +12,6 @@ export default function Profile() {
 
   const [isEditing, setIsEditing] = useState(false);
 
-  // Fetch profile on load
   useEffect(() => {
     const fetchProfile = async () => {
       try {

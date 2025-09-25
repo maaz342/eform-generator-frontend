@@ -66,7 +66,7 @@ export default function Login() {
           <h6 className="mb-3">Or login with Google</h6>
           <GoogleLogin
             onSuccess={() => {
-              window.location.href = "http://localhost:5000/api/auth/google";
+         window.location.href = "/profile";
             }}
             onError={() => {
               console.log("Google Login Failed");

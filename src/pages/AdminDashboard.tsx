@@ -4,7 +4,6 @@ import api from "../services/api";
 export default function AdminDashboard() {
   const [users, setUsers] = useState<any[]>([]);
 
-  // 📌 Fetch Users
   useEffect(() => {
     const fetchUsers = async () => {
       try {
@@ -20,7 +19,6 @@ export default function AdminDashboard() {
     fetchUsers();
   }, []);
 
-  // 📌 Delete User
   const handleDelete = async (id: string) => {
     if (!window.confirm("Are you sure you want to delete this user?")) return;
 

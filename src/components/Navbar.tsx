@@ -8,7 +8,7 @@ export default function Navbar() {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await api.get("/users/profile"); // Fetch current user profile
+        const res = await api.get("/users/profile"); 
         setUser(res.data);
       } catch {
         setUser(null);
@@ -18,8 +18,8 @@ export default function Navbar() {
   }, []);
 
   const handleLogout = () => {
-    localStorage.removeItem("token"); // Clear stored token
-    window.location.href = "/login";  // Redirect to login
+    localStorage.removeItem("token"); 
+    window.location.href = "/login";  
   };
 
   return (
